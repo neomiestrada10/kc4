@@ -6,5 +6,6 @@
     # Implement API calls using requests library
     # Store API data alongside scraped data
     # Create routes to fetch and display API data
+    # Build up your README to include set up instructions, description, and a visual of your application in action
 
 # Compound Work: Expand data sources beyond just web scraping
