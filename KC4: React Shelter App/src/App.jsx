@@ -1,4 +1,4 @@
-import AnimalCard from "./components/AnimalCard";
+// import AnimalCard from "./components/AnimalCard";
 import "./styles.css";
 
 export default function App() {
