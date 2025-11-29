@@ -1,12 +1,12 @@
 // import AnimalCard from "./components/AnimalCard";
-import "./styles.css";
 
 export default function App() {
-  let animalList;
+  // let animalList;
 
   return (
     <div className="App">
-      <AnimalCard />
+      {/* <AnimalCard /> */}
+      <p>Welcome to KC4</p>
     </div>
   );
 }

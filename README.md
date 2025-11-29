@@ -9,4 +9,4 @@
 > git push -u origin <your-branch-name>
 > ```
 
-Submit your work [here](https://docs.google.com/forms/d/e/1FAIpQLSf9ttURTZowN_DEqG_SRKKI7vKMnCmnmXCPF5lxy66bqDRChg/viewform) by Friday 7pm PT at which time the form will be closed and no other submissions will be accepted unless you have previously arranged for an extension.
+Submit your work [here](https://docs.google.com/forms/d/e/1FAIpQLSf9ttURTZowN_DEqG_SRKKI7vKMnCmnmXCPF5lxy66bqDRChg/viewform) by your knowledge check deadline at which time the form will be closed and no other submissions will be accepted unless you have previously arranged for an extension.
