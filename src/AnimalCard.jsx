@@ -8,9 +8,9 @@
 function AnimalCard(props) {
     return (
         <>
-        <h1>Title</h1>
-        <p>Description</p>
-        <im>Picture</im>
+        <h1>{props.title}</h1>
+        <p>{props.description}</p>
+        <im src={props.imageUrl} />
         </>
     );
 }
