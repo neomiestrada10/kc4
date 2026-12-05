@@ -25,7 +25,7 @@ function App() {
       imageUrl="https://i.pinimg.com/736x/cd/95/1c/cd951ceb0d17080e25c6bbf8b636dab9.jpg"
       />
       <AnimalCard
-      title="Sunnny"
+      title="Sunny"
       description="A very happy golden retriever who loves apples."
       imageUrl="https://goldenmeadowsretrievers.com/wp-content/uploads/2023/08/How-To-Tell-If-A-Golden-Retriever-Is-Purebred.webp"
       />
