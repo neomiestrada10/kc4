@@ -1,0 +1,9 @@
+{/* Create a function called AnimalCard that accept props as a parameter
+*/}
+
+
+{/* Return:
+    an h1 displaying the title
+    a p displaying the description
+    an img displaying the imageUrl
+ */}
